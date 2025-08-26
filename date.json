@@ -1,0 +1,20 @@
+[
+  {
+    "title": "サンプルニュース1",
+    "content": "これは記事の内容です。詳細なテキストをここに書けます。",
+    "summary": "これは記事の内容の概要です。30文字以内にまとめ。",
+    "thumbnail": "https://ichef.bbci.co.uk/news/800/cpsprodpb/70c2/live/c42e1c90-8192-11f0-bad1-43a8cc805880.jpg.webp",
+    "author": "作者名",
+    "tags": ["Hack", "Gr3news"],
+    "date": "2025-08-26"
+  },
+  {
+    "title": "サンプルニュース2",
+    "content": "もう一つの記事の内容。",
+    "summary": "別の記事の概要。短くまとめ。",
+    "thumbnail": "https://ichef.bbci.co.uk/news/800/cpsprodpb/70c2/live/c42e1c90-8192-11f0-bad1-43a8cc805880.jpg.webp",
+    "author": "別の作者",
+    "tags": ["Gr3news", "UserNews"],
+    "date": "2025-08-25"
+  }
+]
